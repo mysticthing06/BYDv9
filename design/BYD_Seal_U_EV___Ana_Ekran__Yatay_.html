@@ -1,0 +1,521 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BYD Seal U EV — Ana Ekran (Yatay)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4c124a7afc75d956===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'crimson-accent': '#B4262D',
+        'success': '#1F6E43',
+        'warning': '#9A5B00',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1C1A',
+        'light-on-primary-container': '#858382',
+        'light-secondary': '#B4262D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD5C5B',
+        'light-on-secondary-container': '#60000B',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1C1B1B',
+        'light-on-tertiary-container': '#868383',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#E3E3DC',
+        'light-on-surface-variant': '#464742',
+        'light-outline': '#767872',
+        'light-outline-variant': '#C7C7C0',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F2F1EE',
+        'light-inverse-primary': '#C9C6C4',
+        'dark-primary': '#C9C6C4',
+        'dark-on-primary': '#31302F',
+        'dark-primary-container': '#141413',
+        'dark-on-primary-container': '#807E7C',
+        'dark-secondary': '#FFB3AF',
+        'dark-on-secondary': '#68000D',
+        'dark-secondary-container': '#95091A',
+        'dark-on-secondary-container': '#FF9E99',
+        'dark-tertiary': '#CAC5C5',
+        'dark-on-tertiary': '#313030',
+        'dark-tertiary-container': '#151414',
+        'dark-on-tertiary-container': '#817E7E',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2DF',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2DF',
+        'dark-surface-variant': '#464742',
+        'dark-on-surface-variant': '#C7C7C0',
+        'dark-outline': '#90918B',
+        'dark-outline-variant': '#464742',
+        'dark-inverse-surface': '#E3E2DF',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#5F5E5D',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '0px',
+        'lg': '0px',
+        'xl': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=Commissioner:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full flex flex-col justify-between bg-light-surface border-x border-light-outline-variant max-w-[1440px] mx-auto">
+
+    <!-- TOP STATUS & NAVIGATION BAR -->
+    <header class="w-full bg-light-surface-container-low border-b border-light-outline-variant px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-[8px] h-[8px] rounded-full bg-crimson-accent inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface tracking-wider">BYD SEAL U EV</span>
+        </div>
+        <span class="text-light-outline-variant" aria-hidden="true">|</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">DiLink 13.1</span>
+        <span class="px-gutter-sm py-gutter-xs bg-light-primary-container text-light-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">P</span>
+      </div>
+
+      <nav aria-label="Üst Konsol Durumu" class="flex items-center gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md text-light-on-surface-variant">
+          <span class="inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">thermostat</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">18 °C</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">signal_cellular_alt</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">4G</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bluetooth</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">BT</span>
+          </span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">14:25</span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- MAIN COCKPIT WORKSPACE -->
+    <main class="flex-1 flex flex-col">
+
+      <!-- UPPER 1:1 SPLIT STAGE -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 border-b border-light-outline-variant">
+
+        <!-- LEFT 50%: HERO LIVE NAVIGATION STAGE -->
+        <div class="flex flex-col justify-between bg-light-surface-container-high border-b lg:border-b-0 lg:border-r border-light-outline-variant">
+          <div class="px-gutter-lg py-gutter-sm border-b border-light-outline-variant bg-light-surface-container-low flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">FIG. 01 · CANLI NAVİGASYON</span>
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">41.0082° N, 28.9784° E</span>
+              <span data-design-text-token="label-sm" class="px-gutter-sm py-gutter-xs bg-crimson-accent text-light-on-secondary font-label text-label-sm uppercase">AKTİF ROTA</span>
+            </div>
+          </div>
+
+          <div class="relative flex-1 min-h-[300px] bg-light-surface-container-high overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAiXEJ5xxXjydkwHRh6yyTXRzMOGup3W-0Uz4GC9sCdzFFyjFlRhBIdjuo8YjpSOkpE1ZbHAZkfpoqejBqhKh_qOGxLHwmaK9nikyRvWoywfV9lzJ9eb7mOju0VIV9ISVEDPAI2nyrWOLLOMCO31wJ02lWzLUKfBthT3qTvE9odbQ8JMn0LeB79OM9mmCvBeEnUsiGAF9rQ1l4J-VVA10wl8NzRwlvBIQtS28nkzqGAkdrmmAE7wio94NBtomg" alt="İstanbul Kadıköy - Levent aktif sürüş rotası haritası" class="w-full h-full object-cover min-h-[300px]" data-stitch-original-src="be9797d6aace504c===../../images/istanbul_route_map.jpg">
+            <!-- Corner-pinned route instruction plate -->
+            <div class="absolute top-gutter-md left-gutter-md bg-light-primary-container text-light-on-primary px-gutter-md py-gutter-sm border border-light-primary-container flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[28px]" aria-hidden="true">turn_right</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md tabular-nums">240 m</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-inverse-primary">15 Temmuz Şehitler Köprüsü yönü</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation Summary Footer -->
+          <div class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">HEDEF: LEVENT OFİS</span>
+              <div class="flex items-center gap-gutter-md">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">18 dk</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant tabular-nums">14.2 km · Varış 14:43</span>
+              </div>
+            </div>
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="min-h-[48px] px-gutter-lg py-gutter-sm bg-light-primary-container text-light-on-primary border border-light-primary-container rounded-none inline-flex items-center justify-center transition-colors duration-state-change hover:bg-light-inverse-surface">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-wider">Rotayı Düzenle</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT 50%: VEHICLE STATUS + MEDIA STACK -->
+        <div class="flex flex-col justify-between bg-light-surface">
+
+          <!-- TOP HALF: BYD SEAL U STUDIO RENDER & BATTERY / MODE -->
+          <div class="p-gutter-lg border-b border-light-outline-variant flex flex-col gap-gutter-md bg-light-surface-container-low">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-center">
+              <div class="bg-light-surface-container-high border border-light-outline-variant overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCdp9fuA3hya8x_6Hq84oXi-cpLIN_KgNqV3wTpUca5IszW6YIgG0qymcwGe7mR16gF28eyMDxZ4A2iZbwr2CEk6ArtfFgWksLGvLbeoaONEZLbng-cpBrbARiiP4mbw7WxvUTe2ldszoo6HQYt2_Kk49AckG2Ne566yErWkMOIdbRndepeazF5Tr5mhIpqqphCdq_oM2LSKWxVa4mXLE7GH1DjWQRpByh1SCKIb6m27M3wQVFSxeIMD1vgIw" alt="BYD Seal U EV stüdyo görünümü" class="w-full h-[160px] object-cover" data-stitch-original-src="a25eac6e9f260046===../../images/byd_seal_u_studio.jpg">
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">BLADE BATARYA · 87.0 KWH</span>
+                <div class="flex items-baseline gap-gutter-md">
+                  <span data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums">%78</span>
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface-variant tabular-nums">385 km</span>
+                </div>
+                <div class="w-full h-[6px] bg-light-surface-container-highest">
+                  <div class="h-full bg-light-primary-container w-[78%]"></div>
+                </div>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Ortalama Tüketim: 14.8 kWh/100km</span>
+              </div>
+            </div>
+
+            <!-- COMPONENT: tabs-horizontal (Driving Modes) -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+              <div role="tablist" aria-label="Sürüş Modları" class="grid grid-cols-3 border border-light-outline-variant bg-light-surface">
+                <button role="tab" id="tab-eco" data-mode-btn="eco" aria-selected="false" tabindex="-1" type="button" class="min-h-[44px] px-gutter-md py-gutter-sm text-light-on-surface-variant border-r border-light-outline-variant transition-colors duration-state-change hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase">ECO</span>
+                </button>
+                <button role="tab" id="tab-normal" data-mode-btn="normal" aria-selected="true" tabindex="0" type="button" class="min-h-[44px] px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary border-r border-light-outline-variant transition-colors duration-state-change">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase">NORMAL</span>
+                </button>
+                <button role="tab" id="tab-sport" data-mode-btn="sport" aria-selected="false" tabindex="-1" type="button" class="min-h-[44px] px-gutter-md py-gutter-sm text-light-on-surface-variant transition-colors duration-state-change hover:bg-light-surface-container-high">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase">SPORT</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- BOTTOM HALF: MEDIA PLAYER -->
+          <div class="p-gutter-lg bg-light-surface flex flex-col gap-gutter-md justify-between flex-1">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">MEDYA · SPOTIFY</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">02:14 / 04:08</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmmYBqwcRSYiPZ11gBgHHzyAWn77kF9zDqNNMFepvrLAfgAmrPu2_DVrhAQl3N8069xrJKCmv3U-BOlatw3jGAiHAAhbm9FC9oax46QeERKrWpFgdCA9nKrzIZDr9Jd4o5qsqvp3gxxTrUHW3XYezV8Impu7ASUzGVW7IhM8hlembfZ4Pw9_1-q1iahDrlccnWifyAx-UNb7fy2BrGtEpeMxkgp0dOxzK76Cj2fsMhlna0RLXWlfzfJVvOQbk" alt="Albüm kapağı" class="w-[64px] h-[64px] object-cover border border-light-outline-variant" data-stitch-original-src="33b9f9faadd8fd1e===../../images/album_cover_studio.jpg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">İstanbul&#39;da Sonbahar</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Teoman · En İyiler</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-gutter-xs">
+                <!-- COMPONENT: button-icon (Previous) -->
+                <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Önceki parça" class="w-[48px] h-[48px] bg-light-surface-container-low text-light-on-surface border border-light-outline-variant rounded-none inline-flex items-center justify-center transition-colors duration-state-change hover:bg-light-surface-container-high">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">skip_previous</span>
+                </button>
+                <!-- Play/Pause Primary -->
+                <button id="media-play-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Oynat veya duraklat" class="w-[48px] h-[48px] bg-light-primary-container text-light-on-primary border border-light-primary-container rounded-none inline-flex items-center justify-center transition-colors duration-state-change hover:bg-light-inverse-surface">
+                  <span id="media-play-icon" class="material-symbols-outlined text-[24px]" aria-hidden="true">pause</span>
+                </button>
+                <!-- Next -->
+                <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Sonraki parça" class="w-[48px] h-[48px] bg-light-surface-container-low text-light-on-surface border border-light-outline-variant rounded-none inline-flex items-center justify-center transition-colors duration-state-change hover:bg-light-surface-container-high">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">skip_next</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="w-full h-[4px] bg-light-surface-container-highest">
+              <div class="h-full bg-crimson-accent w-[54%]"></div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- MIDDLE QUICK-ACTION / FILTER RAIL -->
+      <section aria-label="Hızlı Araç Kontrolleri" class="px-gutter-lg py-gutter-sm bg-light-surface-container-low border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">HIZLI KONTROLLER</span>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="min-h-[44px] px-gutter-md py-gutter-xs bg-light-surface text-light-on-surface border border-light-outline-variant rounded-none inline-flex items-center gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">360</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">360° Kamera</span>
+          </button>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="min-h-[44px] px-gutter-md py-gutter-xs bg-light-surface text-light-on-surface border border-light-outline-variant rounded-none inline-flex items-center gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">light_mode</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Otomatik Far</span>
+          </button>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="min-h-[44px] px-gutter-md py-gutter-xs bg-light-surface text-light-on-surface border border-light-outline-variant rounded-none inline-flex items-center gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">electric_bolt</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Rejen: Yüksek</span>
+          </button>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="min-h-[44px] px-gutter-md py-gutter-xs bg-light-surface text-light-on-surface border border-light-outline-variant rounded-none inline-flex items-center gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions_car</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Bagaj Aç</span>
+          </button>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="min-h-[44px] px-gutter-md py-gutter-xs bg-light-primary-container text-light-on-primary border border-light-primary-container rounded-none inline-flex items-center gap-gutter-sm transition-colors duration-state-change hover:bg-light-inverse-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mic</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Hi BYD</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- LOWER 1:1:1 THREE-COLUMN CONSOLE MATRIX -->
+      <section class="grid grid-cols-1 lg:grid-cols-3 border-b border-light-outline-variant flex-1">
+
+        <!-- COLUMN 1: KLİMA VE KOLTUK KONTROLLERİ -->
+        <div class="p-gutter-lg border-b lg:border-b-0 lg:border-r border-light-outline-variant flex flex-col justify-between gap-gutter-md bg-light-surface">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">01 · KLİMA VE KABİN</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">AUTO · A/C</span>
+          </header>
+
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <!-- Sürücü Sıcaklık -->
+            <div class="bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">SÜRÜCÜ</span>
+              <div class="flex items-center justify-between">
+                <button type="button" data-temp-target="driver" data-temp-delta="-0.5" aria-label="Sürücü sıcaklığını düşür" class="w-[40px] h-[40px] bg-light-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-high">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">remove</span>
+                </button>
+                <span id="driver-temp" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">22.0°</span>
+                <button type="button" data-temp-target="driver" data-temp-delta="0.5" aria-label="Sürücü sıcaklığını artır" class="w-[40px] h-[40px] bg-light-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-high">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Yolcu Sıcaklık -->
+            <div class="bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">YOLCU</span>
+              <div class="flex items-center justify-between">
+                <button type="button" data-temp-target="passenger" data-temp-delta="-0.5" aria-label="Yolcu sıcaklığını düşür" class="w-[40px] h-[40px] bg-light-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-high">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">remove</span>
+                </button>
+                <span id="passenger-temp" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">21.5°</span>
+                <button type="button" data-temp-target="passenger" data-temp-delta="0.5" aria-label="Yolcu sıcaklığını artır" class="w-[40px] h-[40px] bg-light-surface border border-light-outline-variant inline-flex items-center justify-center hover:bg-light-surface-container-high">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Koltuk Isıtma & Senkronize -->
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-crimson-accent" aria-hidden="true">airline_seat_recline_normal</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Sürücü Koltuk Isıtma</span>
+            </div>
+            <span data-design-text-token="label-md" class="px-gutter-sm py-gutter-xs bg-crimson-accent text-light-on-secondary font-label text-label-md uppercase tabular-nums">SEVİYE 2</span>
+          </div>
+        </div>
+
+        <!-- COLUMN 2: ENERJİ VE ŞARJ ÖZETİ -->
+        <div class="p-gutter-lg border-b lg:border-b-0 lg:border-r border-light-outline-variant flex flex-col justify-between gap-gutter-md bg-light-surface">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">02 · ENERJİ VE ŞARJ</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-success tabular-nums">26 °C İDEAL</span>
+          </header>
+
+          <div class="flex flex-col divide-y divide-light-outline-variant">
+            <div class="py-gutter-sm flex items-center justify-between">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Anlık Güç Akışı</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-success tabular-nums">+12 kW Rejen</span>
+            </div>
+            <div class="py-gutter-sm flex items-center justify-between">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Tahmini Varış Şarjı</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">%74 · 364 km</span>
+            </div>
+            <div class="py-gutter-sm flex items-center justify-between">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">En Yakın Hızlı Şarj</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-crimson-accent tabular-nums">ZES 2.1 km · 150 kW</span>
+            </div>
+          </div>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full min-h-[48px] px-gutter-md py-gutter-sm bg-light-surface-container-low text-light-on-surface border border-light-outline-variant rounded-none inline-flex items-center justify-center gap-gutter-sm transition-colors duration-state-change hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">ev_station</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Şarj İstasyonu Bul</span>
+          </button>
+        </div>
+
+        <!-- COLUMN 3: ARAÇ DURUMU VE HIZLI ROTALAR -->
+        <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md bg-light-surface">
+          <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">03 · ARAÇ VE ROTALAR</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">2.5 BAR</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <!-- COMPONENT: card-interactive-2 -->
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-none px-gutter-md py-gutter-sm flex items-center justify-between transition-colors duration-state-change hover:bg-light-surface-container-high cursor-pointer">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">home</span>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Ev (Kadıköy)</span>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">22 dk · 16.4 km</span>
+            </div>
+
+            <!-- COMPONENT: card-interactive-2 -->
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-none px-gutter-md py-gutter-sm flex items-center justify-between transition-colors duration-state-change hover:bg-light-surface-container-high cursor-pointer">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">ev_station</span>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">ZES Zorlu Center</span>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-crimson-accent tabular-nums">6 dk · 2.1 km</span>
+            </div>
+          </div>
+
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Kapılar ve Bagaj</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">KİLİTLİ</span>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- PERSISTENT BOTTOM DILINK DOCK -->
+    <footer class="w-full bg-light-surface-container-low">
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="w-full">
+        <div role="tablist" aria-label="DiLink Ana Gezinme" class="grid grid-cols-3 sm:grid-cols-6">
+          <button role="tab" aria-selected="true" tabindex="0" type="button" class="min-h-[56px] px-gutter-md py-gutter-sm bg-light-primary-container text-light-on-primary inline-flex items-center justify-center gap-gutter-sm border-r border-light-outline-variant">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Ana Ekran</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" type="button" class="min-h-[56px] px-gutter-md py-gutter-sm text-light-on-surface-variant inline-flex items-center justify-center gap-gutter-sm border-r border-light-outline-variant hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">map</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Navigasyon</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" type="button" class="min-h-[56px] px-gutter-md py-gutter-sm text-light-on-surface-variant inline-flex items-center justify-center gap-gutter-sm border-r border-light-outline-variant hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">ac_unit</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Klima</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" type="button" class="min-h-[56px] px-gutter-md py-gutter-sm text-light-on-surface-variant inline-flex items-center justify-center gap-gutter-sm border-r border-light-outline-variant hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">battery_charging_full</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Şarj</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" type="button" class="min-h-[56px] px-gutter-md py-gutter-sm text-light-on-surface-variant inline-flex items-center justify-center gap-gutter-sm border-r border-light-outline-variant hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">music_note</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Medya</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" type="button" class="min-h-[56px] px-gutter-md py-gutter-sm text-light-on-surface-variant inline-flex items-center justify-center gap-gutter-sm hover:bg-light-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Araç</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Driving mode selector
+      var modeBtns = document.querySelectorAll('[data-mode-btn]');
+      modeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          modeBtns.forEach(function (b) {
+            b.setAttribute('aria-selected', 'false');
+            b.setAttribute('tabindex', '-1');
+            b.classList.remove('bg-light-primary-container', 'text-light-on-primary');
+            b.classList.add('text-light-on-surface-variant');
+          });
+          btn.setAttribute('aria-selected', 'true');
+          btn.setAttribute('tabindex', '0');
+          btn.classList.remove('text-light-on-surface-variant');
+          btn.classList.add('bg-light-primary-container', 'text-light-on-primary');
+        });
+      });
+
+      // Climate steppers
+      var temps = { driver: 22.0, passenger: 21.5 };
+      document.querySelectorAll('[data-temp-target]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-temp-target');
+          var delta = parseFloat(btn.getAttribute('data-temp-delta'));
+          temps[target] = Math.min(30.0, Math.max(16.0, temps[target] + delta));
+          var el = document.getElementById(target + '-temp');
+          if (el) el.textContent = temps[target].toFixed(1) + '°';
+        });
+      });
+
+      // Media play/pause
+      var playBtn = document.getElementById('media-play-btn');
+      var playIcon = document.getElementById('media-play-icon');
+      if (playBtn && playIcon) {
+        playBtn.addEventListener('click', function () {
+          playIcon.textContent = playIcon.textContent.trim() === 'pause' ? 'play_arrow' : 'pause';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

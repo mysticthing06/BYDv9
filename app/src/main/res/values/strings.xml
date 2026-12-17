@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Seal U DiLink</string>
+    <string name="brand_header">BYD SEAL U EV</string>
+    <string name="dilink_version">DiLink 13.1</string>
+    <string name="nav_home">Ana Ekran</string>
+    <string name="nav_home_short">Ana</string>
+    <string name="nav_navigation">Navigasyon</string>
+    <string name="nav_map_short">Harita</string>
+    <string name="nav_climate">Klima</string>
+    <string name="nav_charging">Şarj</string>
+    <string name="nav_media">Medya</string>
+    <string name="nav_vehicle">Araç</string>
+    <string name="tab_cluster">Gösterge</string>
+    <string name="tab_mobile">Mobil</string>
+    <string name="cd_map_route">İstanbul Kadıköy - Levent aktif sürüş rotası haritası</string>
+    <string name="cd_vehicle_studio">BYD Seal U EV stüdyo görünümü</string>
+    <string name="cd_album_cover">Albüm kapağı</string>
+</resources>
